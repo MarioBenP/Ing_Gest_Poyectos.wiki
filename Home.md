@@ -21,3 +21,5 @@ Welcome to the Ing_Gest_Poyectos wiki!
 ## 4.4. Artefactos
 ## 4.5. Eventos
 ## 4.6. Prácticas para flexibilizar scrum 
+
+# GLOSARIO
