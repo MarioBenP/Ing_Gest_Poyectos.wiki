@@ -7,3 +7,7 @@ Nombre y referencia de los alumnos:
 * Mario Benito Polo --> @MarioBenP
 
 Hemos realizado una Wiki en conjunto para una mejor comprensión del libro Scrum Master 
+
+Principales fuentes bibliografías
+
+Enlace al libro Scrum: [Libro scrum](https://www.scrummanager.com/files/scrum_master.pdf)
